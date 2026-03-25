@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Checkout Seguro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="loading-screen">
+        <i class="fas fa-circle-notch fa-spin fa-3x"></i>
+        <p>Buscando oferta exclusiva...</p>
+    </div>
+
+    <div class="checkout-card" id="app-content" style="display: none;">
+        <img id="p-img" class="product-image" src="" alt="Produto">
+        <div class="content">
+            <div class="seller-badge">
+                <i class="fas fa-user-check"></i> 
+                Vendedor: <span id="v-nome">...</span>
+            </div>
+            <h1 id="p-nome">Carregando...</h1>
+            <span class="price-tag" id="p-preco">R$ 0,00</span>
+            
+            <div class="form-group">
+                <label for="cli-nome">Seu Nome</label>
+                <input type="text" id="cli-nome" placeholder="Como quer ser chamado?">
+                
+                <label for="cli-end">Endereço de Entrega</label>
+                <input type="text" id="cli-end" placeholder="Rua, Número, Bairro e Cidade">
+                
+                <button class="btn-order" id="btn-finalizar">
+                    <i class="fab fa-whatsapp"></i> CONCLUIR NO WHATSAPP
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
